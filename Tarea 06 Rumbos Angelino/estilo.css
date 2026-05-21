@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+
+}
+html {
+    scroll-behavior: smooth;
+}
+#cabecera{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;  
+    align-items: center;
+    height: 50px; 
+    background-color: #f7b63f;
+    position: sticky;
+    top: 0;
+}
+body{
+    background-color: black;
+}
+#Titulo h1{
+    color: white;
+    font-size: 30px;
+    margin-top: 160px;
+    text-align: center;
+}
+#Titulo2 h3{
+    color: white;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-top: 40px;
+    text-align: center;
+}
+#menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+#menu ul{
+    display: flex;
+    list-style-type: none;
+    flex-direction: row;
+    justify-content: center;
+    height: 100%;
+    font-size: 20px;
+    gap: 20px;
+}
+#menu a {
+    color: black;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 17px;
+    transition: transform 0.4s, color 0.4s;
+    margin: 0 20px;
+}
+#menu a:hover{
+    color: white;
+    transform: scale(1.05);
+}
+#heroe-villano{
+    background-color: #0c0c17;
+    margin-top: 150px;
+    position: relative; 
+}
+ #padre{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 0;
+}
+.card{
+    width: 280px;
+    background-color: #1E2329;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(247, 182, 63, 0.4);
+}
+.insignia{
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background-color: aqua;
+    color: #111;
+    font-weight: 700;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    z-index: 2;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+.insignia--sith{
+    background-color: rgba(168, 26, 26, 0.95);
+    color: #fff;
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease, filter 0.4s ease;
+    filter: grayscale(0.6) brightness(0.8);
+    transform: scale(1);
+}
+.card:hover img{
+    transform: scale(1.05);
+    filter: none;
+}
+.card-content{
+    padding: 24px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.4s ease;
+}
+.card:hover .card-content{
+    transform: translateY(-5px);
+}
+.card-content h2{
+    margin: 0;
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card-content p{
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #d1d1d1;
+}
+@media (max-width: 720px) {
+    #padre{
+        flex-direction: column;
+        align-items: center;
+    }
+    .card{
+        width: 100%;
+        max-width: 420px;
+    }
+}
+#boton{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #f7b63f;
+    z-index: 1000;
+    border-radius: 100%;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s ease;
+}
+#boton:hover{
+    background-color: #f7b63f;
+    transform: rotate(360deg);
+    transition: 1s ease;
+}
+#boton i {
+    color: #111;
+    transition: color 0.3s ease;
+    font-size: 10px;
+}
